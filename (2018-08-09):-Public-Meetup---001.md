@@ -1,6 +1,6 @@
 # Talker:
 
-0. Ceremony - Xhub/Chainmap/Ecologic
+0. Ceremony - Xhub/Chainmap/Ecologic Capital
 
 1. Maybe 30 mins - to be confirmed
 [Jeremiah](https://www.linkedin.com/in/jeremiah-wagstaff-483b5057/ ) - Technical discussions on Subspace
@@ -13,4 +13,4 @@
 1. Developers
 2. BlockChain Club
 
-
+# Things to do

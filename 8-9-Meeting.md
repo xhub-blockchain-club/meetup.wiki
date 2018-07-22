@@ -1,0 +1,1 @@
+8/9 confirmed   Jeremiah Wagstaff Tech speaker sub space infrastructure

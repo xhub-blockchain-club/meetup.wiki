@@ -1,4 +1,4 @@
-1. XHub BlockCLabel design
+XHub BlockCLabel design
    Charles
     
 Post of the meetup using eventbrite with our tech talk link template.
